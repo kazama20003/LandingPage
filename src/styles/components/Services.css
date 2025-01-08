@@ -1,0 +1,161 @@
+/* Estilos para la sección de servicios */
+.services-section {
+    width: 100%;
+    padding: 20px 15rem;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    color: var(--text-secondary-color);
+}
+
+.services-container{
+    width: 100%;
+    color: var(--text-color);    
+}
+
+.encabezado-s{
+    width: 550px;
+    padding-top: 80px;
+    padding-bottom: 50px;
+}
+
+.tittle-s{
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.tittle-s span{
+    border-top: 2px solid var(--primary-color);
+    width: 100px;
+}
+
+.services-list {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: start;
+    justify-items: center;
+    flex: 2;
+    width: 100%;
+}
+
+.target-item {
+    padding: 40px;
+    padding-inline: 60px;
+    display: flex;
+    flex-direction: column;
+    max-width: 350px;
+    height: 500px;
+    border-radius: 15px;
+    background: var(--text-color);
+    color: var(--text-secondary-color);
+}
+
+.target-item ul{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-left: 10px;
+    height: 240px;
+}
+
+.target-item ul li{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+.btn-c{
+    background: var(--text-secondary-color);
+    color: var(--text-color);
+    padding: 15px;
+    text-align: center;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform ease 0.2s, box-shadow ease 0.2s;
+    text-decoration: none;
+
+}
+
+.btn-c:hover{
+    transform: translate(0, -3px);
+    box-shadow: 0 20px 80px -10px var(--secondary-color);
+}
+
+.icon-container {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.target-item div h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.content p {
+    font-size: 16px;
+    color: var(--text-secondary-color);
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .services-section {
+        padding: 20px 10rem;
+    }
+
+    .encabezado-s {
+        width: 100%;
+    }
+
+    .services-list {
+        gap: 20px;
+    }
+
+    .target-item {
+        max-width: 300px;
+        height: auto;
+        padding: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .services-section {
+        padding: 20px 3rem;
+    }
+
+    .services-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    
+}
+
+@media (max-width: 480px) {
+    .services-section {
+        padding: 20px 1rem;
+    }
+
+    .encabezado-s {
+        padding-top: 50px;
+        padding-bottom: 30px;
+    }
+
+ 
+    .target-item div h2 {
+        font-size: 24px;
+    }
+
+    .target-item ul li {
+        font-size: 14px;
+    }
+
+    .btn-c {
+        padding: 10px;
+    }
+}

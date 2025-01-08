@@ -1,0 +1,85 @@
+.section__us {
+    width: 100%;
+    height: 850px;
+    background-image: url("https://weremote.net/wp-content/uploads/2022/08/programador-concentrado-ordenador-oficina.jpg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed; /* Efecto parallax */
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 20px;
+    z-index: 0;
+}
+
+/* Overlay oscuro */
+.section__us::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo opaco oscuro */
+    z-index: 1;
+}
+
+.section__us-information {
+    position: relative;
+    z-index: 2; /* Asegúrate de que el contenido esté por encima del overlay */
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo semitransparente */
+    padding: 40px;
+    padding-inline: 60px;
+    padding-bottom: 60px;
+    border-radius: 15px;
+    color: #fff;
+    max-width: 600px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.section__us h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.section__us p {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.section__us button {
+    background-color:var(--primary-color);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+/* .section__us button:hover {
+    background-color: var(--bac-color);
+   
+} */
+
+.section__us button a {
+    color: var(--text-secondary-color);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+/* .section__us button a:hover{
+    color: var(--text-secondary-color);
+} */
+.section__us button a svg {
+    margin-left: 10px;
+}

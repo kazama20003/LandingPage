@@ -1,0 +1,179 @@
+/* General styles */
+.footer {
+    background-color: var(--text-color);
+    color: var(--text-secondary-color);
+    padding: 4rem;
+}
+
+.container-footer {
+    padding: 2rem 15rem;
+   
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    border-radius: 10px;
+}
+
+/* Footer top */
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1rem;
+}
+
+.footer-top h2 {
+    font-size: 3.2rem;
+    font-weight: 800;
+}
+
+.footer-top .footer-top-direccion {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-top-direccion li {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.footer-top li p, 
+.footer-top li a {
+    font-size: 1rem;
+    color: var(--secondary-color-4);
+}
+
+/* Footer middle */
+.footer-middle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.footer-logo h2 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;;
+    font-size: 2.5rem;
+}
+
+.footer-links-informacion, 
+.footer-social-icons {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+.footer-links-informacion a, 
+.footer-social-icons a {
+    font-size: 1rem;
+    color: var(--secondary-color-4);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links-informacion a:hover, 
+.footer-social-icons a:hover {
+    color: var(--accent-color);
+}
+
+/* Footer bottom */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255, 247, 247, 0.507);
+    padding-top: 1rem;
+}
+
+.footer-bottom-politicas {
+    display: flex;
+    gap: 2rem;
+}
+
+.footer-bottom-politicas a {
+    font-size: 0.875rem;
+    color: var(--secondary-color-4);
+    text-decoration: none;
+}
+
+.footer-bottom-politicas a:hover {
+    color: var(--accent-color);
+}
+
+/* Icons */
+.iconLocation, .EmailIcon {
+    background-color: #fff;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+/* Responsive styles */
+@media (max-width: 1024px) {
+    .footer{
+        padding: 2rem 10px;
+    }
+   
+
+    .footer-top h2 {
+        font-size: 2.5rem;
+    }
+
+    .footer-middle {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+
+    .footer-links-informacion, 
+    .footer-social-icons {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        padding: 0px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .container-footer {
+        padding: 2rem;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-top h2 {
+        font-size: 2rem;
+    }
+
+    .footer-top-direccion {
+        margin-top: 1rem;
+    }
+
+    .footer-social-icons{
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+    }
+    .footer-middle {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .footer-bottom-politicas {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
