@@ -1,0 +1,182 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15rem;
+  background-color: var(--background-color);
+  box-sizing: border-box;
+  position: fixed;
+  width: 100%;
+  z-index: 10;
+}
+
+.container-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-logo {
+  margin-right: auto;
+}
+
+.logo-link {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn {
+  font-weight: bold;
+  color: var(--text-color);
+  padding: 10px 20px;
+  border-radius: 40px;
+  text-decoration: none;
+  transition: background-color 0.5s ease;
+}
+
+.btn:hover {
+  background: var(--text-color);
+  color: var(--text-secondary-color);
+}
+
+.hamburger-menu {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger-menu .bar {
+  width: 25px;
+  height: 3px;
+  background-color: black;
+  transition: transform 0.3s ease;
+}
+
+.hamburger-menu .bar.open:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger-menu .bar.open:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger-menu .bar.open:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+@media (max-width: 860px) {
+  .nav {
+    padding: 0 2rem;
+    width: 100vw;
+    box-sizing: border-box;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 290px; /*Anchura del aside*/
+    /* width: 100%; */
+    background-color: rgba(2, 7, 12, 0.63); /* Fondo opaco */
+    backdrop-filter: blur(10px); /* Efecto borroso */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease, visibility 0.5s ease, transform 0.5s ease;
+    transform: translateX(100%);
+    z-index: 1;
+  }
+
+  .nav-links.open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav-links a {
+    font-size: 24px;
+    color: var(--text-secondary-color);
+  }
+
+  .hamburger-menu  {
+    display: flex;
+    z-index: 101;
+  }
+  
+  
+
+  body.no-scroll {
+    overflow: hidden;
+  }
+}
+
+/* Animación de texto */
+.nav-item-container {
+  overflow: hidden;
+}
+
+.hoverable {
+  position: relative;
+  display: inline-block;
+}
+
+.word {
+  display: inline-block;
+  position: relative;
+}
+
+.white {
+  opacity: 1;
+  transition: transform 0.3s cubic-bezier(0.77, 0, 0.175, 1), opacity 0.3s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.black {
+  color: var(--primary-color);
+  opacity: 0;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  transition: transform 0.3s cubic-bezier(0.77, 0, 0.175, 1), opacity 0.3s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.hoverable:hover .white {
+  transform: translateY(-100%);
+  opacity: 0;
+}
+
+.hoverable:hover .black {
+  transform: translateY(-100%);
+  opacity: 1;
+}
